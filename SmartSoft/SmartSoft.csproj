@@ -8,4 +8,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\SmartSoft.PoslovnaLogika\SmartSoft.PoslovnaLogika.csproj" />
+    <ProjectReference Include="..\SmartSoft.PristupPodacima\SmartSoft.PristupPodacima.csproj" />
+  </ItemGroup>
+
 </Project>

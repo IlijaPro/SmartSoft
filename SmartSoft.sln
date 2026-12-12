@@ -5,6 +5,10 @@ VisualStudioVersion = 17.14.36301.6 d17.14
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartSoft", "SmartSoft\SmartSoft.csproj", "{CBE557E5-74BA-49C6-A50D-5EC5B9D4036B}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartSoft.PoslovnaLogika", "SmartSoft.PoslovnaLogika\SmartSoft.PoslovnaLogika.csproj", "{E47F2DA2-85D7-416F-8F18-588D32D57737}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartSoft.PristupPodacima", "SmartSoft.PristupPodacima\SmartSoft.PristupPodacima.csproj", "{9F3B6F06-45CF-4612-9B2E-A31FED629DCF}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -15,6 +19,14 @@ Global
 		{CBE557E5-74BA-49C6-A50D-5EC5B9D4036B}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{CBE557E5-74BA-49C6-A50D-5EC5B9D4036B}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{CBE557E5-74BA-49C6-A50D-5EC5B9D4036B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E47F2DA2-85D7-416F-8F18-588D32D57737}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E47F2DA2-85D7-416F-8F18-588D32D57737}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E47F2DA2-85D7-416F-8F18-588D32D57737}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E47F2DA2-85D7-416F-8F18-588D32D57737}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9F3B6F06-45CF-4612-9B2E-A31FED629DCF}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F3B6F06-45CF-4612-9B2E-A31FED629DCF}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F3B6F06-45CF-4612-9B2E-A31FED629DCF}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F3B6F06-45CF-4612-9B2E-A31FED629DCF}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
