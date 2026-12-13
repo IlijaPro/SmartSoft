@@ -1,12 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-using System.Windows.Forms;
+﻿using SmartSoft.PristupPodacima;
 
 namespace SmartSoft
 {
@@ -15,6 +7,25 @@ namespace SmartSoft
         public GlavnaForma()
         {
             InitializeComponent();
+
+            try
+            {
+                KonekcijaBaze.ProveriKonekciju();
+
+                MessageBox.Show(
+                    "Povezivanje sa bazom SmartSoftBaza je uspešno.",
+                    "Provera konekcije",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Information);
+            }
+            catch (Exception greska)
+            {
+                MessageBox.Show(
+                    greska.Message,
+                    "Povezivanje nije uspelo",
+                    MessageBoxButtons.OK,
+                    MessageBoxIcon.Error);
+            }
         }
     }
 }
