@@ -144,6 +144,7 @@
             btnPartneri.Text = "Poslovni partneri";
             btnPartneri.TextAlign = ContentAlignment.MiddleLeft;
             btnPartneri.UseVisualStyleBackColor = false;
+            btnPartneri.Click += btnPartneri_Click;
             // 
             // btnPocetnoStanje
             // 

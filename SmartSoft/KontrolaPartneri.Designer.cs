@@ -137,6 +137,7 @@
             btnIzmeni.TabIndex = 1;
             btnIzmeni.Text = "Izmeni partnera";
             btnIzmeni.UseVisualStyleBackColor = false;
+            btnIzmeni.Click += btnIzmeni_Click;
             // 
             // txtPretraga
             // 
@@ -148,6 +149,7 @@
             txtPretraga.PlaceholderText = "Šifra, naziv ili PIB";
             txtPretraga.Size = new Size(330, 32);
             txtPretraga.TabIndex = 0;
+            txtPretraga.TextChanged += txtPretraga_TextChanged;
             // 
             // btnObrisi
             // 
@@ -164,6 +166,7 @@
             btnObrisi.TabIndex = 2;
             btnObrisi.Text = "Obriši partnera";
             btnObrisi.UseVisualStyleBackColor = false;
+            btnObrisi.Click += btnObrisi_Click;
             // 
             // lblVrsta
             // 
@@ -189,6 +192,7 @@
             cmbVrsta.Name = "cmbVrsta";
             cmbVrsta.Size = new Size(240, 33);
             cmbVrsta.TabIndex = 1;
+            cmbVrsta.SelectedIndexChanged += cmbVrsta_SelectedIndexChanged;
             // 
             // panelTabela
             // 

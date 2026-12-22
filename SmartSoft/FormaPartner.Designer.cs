@@ -344,6 +344,7 @@
             btnSacuvaj.TabIndex = 9;
             btnSacuvaj.Text = "Sačuvaj";
             btnSacuvaj.UseVisualStyleBackColor = false;
+            btnSacuvaj.Click += btnSacuvaj_Click;
             // 
             // btnOtkazi
             // 
@@ -361,6 +362,7 @@
             btnOtkazi.TabIndex = 10;
             btnOtkazi.Text = "Otkaži";
             btnOtkazi.UseVisualStyleBackColor = false;
+            btnOtkazi.Click += btnOtkazi_Click;
             // 
             // FormaPartner
             // 
