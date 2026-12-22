@@ -1,31 +1,25 @@
-﻿using SmartSoft.PristupPodacima;
+﻿using SmartSoft.PoslovnaLogika;
 
 namespace SmartSoft
 {
     public partial class GlavnaForma : Form
     {
-        public GlavnaForma()
+
+
+        public GlavnaForma(string punoIme, string uloga)
         {
             InitializeComponent();
 
-            try
-            {
-                KonekcijaBaze.ProveriKonekciju();
+            lblKorisnik.Text = "Korisnik: " + punoIme + " | Uloga: " + uloga;
 
-                MessageBox.Show(
-                    "Povezivanje sa bazom SmartSoftBaza je uspešno.",
-                    "Provera konekcije",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Information);
-            }
-            catch (Exception greska)
-            {
-                MessageBox.Show(
-                    greska.Message,
-                    "Povezivanje nije uspelo",
-                    MessageBoxButtons.OK,
-                    MessageBoxIcon.Error);
-            }
+            btnKorisnici.Visible = uloga == "Administrator";
+        }
+
+       
+
+        private void btnOdjava_Click_1(object sender, EventArgs e)
+        {
+            Close();
         }
     }
 }

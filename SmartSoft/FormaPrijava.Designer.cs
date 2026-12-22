@@ -196,6 +196,7 @@
             btnPrijaviSe.TabIndex = 3;
             btnPrijaviSe.Text = "Prijavi se";
             btnPrijaviSe.UseVisualStyleBackColor = false;
+            btnPrijaviSe.Click += btnPrijaviSe_Click_1;
             // 
             // FormaPrijava
             // 
