@@ -163,6 +163,7 @@
             btnPocetnoStanje.Text = "Početno stanje";
             btnPocetnoStanje.TextAlign = ContentAlignment.MiddleLeft;
             btnPocetnoStanje.UseVisualStyleBackColor = false;
+            btnPocetnoStanje.Click += btnPocetnoStanje_Click;
             // 
             // btnNalozi
             // 

@@ -17,12 +17,10 @@ namespace SmartSoft
                 !txtLozinka.UseSystemPasswordChar;
         }
 
-        
-
         private void btnPrijaviSe_Click_1(object sender, EventArgs e)
         {
             SmartSoft.PoslovnaLogika.PoslovnaPrijava prijava =
-        new SmartSoft.PoslovnaLogika.PoslovnaPrijava();
+                new SmartSoft.PoslovnaLogika.PoslovnaPrijava();
 
             bool uspesno = prijava.ProveriPrijavu(
                 txtKorisnickoIme.Text,
@@ -30,11 +28,15 @@ namespace SmartSoft
 
             if (uspesno)
             {
-                MessageBox.Show("Uspešno ste se prijavili.", "Uspešna prijava");
+                MessageBox.Show(
+                    "Uspešno ste se prijavili.",
+                    "Uspešna prijava");
+
                 string punoIme = prijava.PunoIme;
                 string uloga = prijava.Uloga;
 
-                using (GlavnaForma glavna = new GlavnaForma(punoIme, uloga))
+                using (GlavnaForma glavna = new GlavnaForma(
+                    punoIme, uloga, prijava.KorisnikId))
                 {
                     glavna.ShowDialog();
                 }
@@ -42,7 +44,7 @@ namespace SmartSoft
             else
             {
                 MessageBox.Show(
-                    "Uneli ste neispravne podatke.","Greska");
+                    "Uneli ste neispravne podatke.", "Greska");
             }
         }
     }

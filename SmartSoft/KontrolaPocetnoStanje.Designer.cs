@@ -16,9 +16,9 @@
 
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle3 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle10 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle12 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle11 = new DataGridViewCellStyle();
             panelZaglavlje = new Panel();
             lblNaslov = new Label();
             lblOpis = new Label();
@@ -43,6 +43,7 @@
             lblRazlika = new Label();
             lblIznosRazlike = new Label();
             btnSacuvaj = new Button();
+            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
             panelZaglavlje.SuspendLayout();
             panelUnos.SuspendLayout();
             panelTabela.SuspendLayout();
@@ -124,6 +125,7 @@
             cmbGodina.Name = "cmbGodina";
             cmbGodina.Size = new Size(220, 33);
             cmbGodina.TabIndex = 0;
+            cmbGodina.SelectedIndexChanged += cmbGodina_SelectedIndexChanged;
             // 
             // btnUcitaj
             // 
@@ -139,6 +141,7 @@
             btnUcitaj.TabIndex = 1;
             btnUcitaj.Text = "Učitaj";
             btnUcitaj.UseVisualStyleBackColor = false;
+            btnUcitaj.Click += btnUcitaj_Click;
             // 
             // lblStatus
             // 
@@ -165,6 +168,7 @@
             btnDodajStavku.TabIndex = 2;
             btnDodajStavku.Text = "Dodaj stavku";
             btnDodajStavku.UseVisualStyleBackColor = false;
+            btnDodajStavku.Click += btnDodajStavku_Click;
             // 
             // btnUkloniStavku
             // 
@@ -180,6 +184,7 @@
             btnUkloniStavku.TabIndex = 3;
             btnUkloniStavku.Text = "Ukloni stavku";
             btnUkloniStavku.UseVisualStyleBackColor = false;
+            btnUkloniStavku.Click += btnUkloniStavku_Click;
             // 
             // panelTabela
             // 
@@ -199,24 +204,24 @@
             tabelaStavke.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             tabelaStavke.BackgroundColor = Color.White;
             tabelaStavke.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle1.BackColor = Color.FromArgb(24, 32, 73);
-            dataGridViewCellStyle1.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            dataGridViewCellStyle1.ForeColor = Color.White;
-            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(24, 32, 73);
-            dataGridViewCellStyle1.SelectionForeColor = Color.White;
-            tabelaStavke.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle10.BackColor = Color.FromArgb(24, 32, 73);
+            dataGridViewCellStyle10.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            dataGridViewCellStyle10.ForeColor = Color.White;
+            dataGridViewCellStyle10.SelectionBackColor = Color.FromArgb(24, 32, 73);
+            dataGridViewCellStyle10.SelectionForeColor = Color.White;
+            tabelaStavke.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle10;
             tabelaStavke.ColumnHeadersHeight = 46;
             tabelaStavke.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
             tabelaStavke.Columns.AddRange(new DataGridViewColumn[] { kolonaKonto, kolonaPartner, kolonaDuguje, kolonaPotrazuje });
-            dataGridViewCellStyle3.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle3.BackColor = Color.White;
-            dataGridViewCellStyle3.Font = new Font("Segoe UI", 10F);
-            dataGridViewCellStyle3.ForeColor = Color.FromArgb(40, 50, 75);
-            dataGridViewCellStyle3.Padding = new Padding(4, 0, 4, 0);
-            dataGridViewCellStyle3.SelectionBackColor = Color.FromArgb(218, 228, 250);
-            dataGridViewCellStyle3.SelectionForeColor = Color.FromArgb(24, 32, 73);
-            dataGridViewCellStyle3.WrapMode = DataGridViewTriState.False;
-            tabelaStavke.DefaultCellStyle = dataGridViewCellStyle3;
+            dataGridViewCellStyle12.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle12.BackColor = Color.White;
+            dataGridViewCellStyle12.Font = new Font("Segoe UI", 10F);
+            dataGridViewCellStyle12.ForeColor = Color.FromArgb(40, 50, 75);
+            dataGridViewCellStyle12.Padding = new Padding(4, 0, 4, 0);
+            dataGridViewCellStyle12.SelectionBackColor = Color.FromArgb(218, 228, 250);
+            dataGridViewCellStyle12.SelectionForeColor = Color.FromArgb(24, 32, 73);
+            dataGridViewCellStyle12.WrapMode = DataGridViewTriState.False;
+            tabelaStavke.DefaultCellStyle = dataGridViewCellStyle12;
             tabelaStavke.Dock = DockStyle.Fill;
             tabelaStavke.EditMode = DataGridViewEditMode.EditOnEnter;
             tabelaStavke.EnableHeadersVisualStyles = false;
@@ -230,6 +235,9 @@
             tabelaStavke.SelectionMode = DataGridViewSelectionMode.FullRowSelect;
             tabelaStavke.Size = new Size(934, 226);
             tabelaStavke.TabIndex = 0;
+            tabelaStavke.CellValueChanged += tabelaStavke_CellValueChanged;
+            tabelaStavke.CurrentCellDirtyStateChanged += tabelaStavke_CurrentCellDirtyStateChanged;
+            tabelaStavke.DataError += tabelaStavke_DataError;
             // 
             // kolonaKonto
             // 
@@ -249,10 +257,10 @@
             // 
             // kolonaDuguje
             // 
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleRight;
-            dataGridViewCellStyle2.Format = "N2";
-            dataGridViewCellStyle2.NullValue = "0,00";
-            kolonaDuguje.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle11.Alignment = DataGridViewContentAlignment.MiddleRight;
+            dataGridViewCellStyle11.Format = "N2";
+            dataGridViewCellStyle11.NullValue = "0,00";
+            kolonaDuguje.DefaultCellStyle = dataGridViewCellStyle11;
             kolonaDuguje.FillWeight = 15F;
             kolonaDuguje.HeaderText = "Duguje";
             kolonaDuguje.MinimumWidth = 120;
@@ -365,20 +373,20 @@
             btnSacuvaj.TabIndex = 0;
             btnSacuvaj.Text = "Sačuvaj početno stanje";
             btnSacuvaj.UseVisualStyleBackColor = false;
+            btnSacuvaj.Click += btnSacuvaj_Click;
             // 
             // KontrolaPocetnoStanje
             // 
             AutoScaleDimensions = new SizeF(9F, 23F);
             AutoScaleMode = AutoScaleMode.Font;
             BackColor = Color.FromArgb(242, 245, 250);
-            ClientSize = new Size(982, 703);
             Controls.Add(panelTabela);
             Controls.Add(panelZbir);
             Controls.Add(panelUnos);
             Controls.Add(panelZaglavlje);
             Font = new Font("Segoe UI", 10F);
             Name = "KontrolaPocetnoStanje";
-            Text = "SmartSoft — Početno stanje";
+            Size = new Size(982, 703);
             panelZaglavlje.ResumeLayout(false);
             panelZaglavlje.PerformLayout();
             panelUnos.ResumeLayout(false);
