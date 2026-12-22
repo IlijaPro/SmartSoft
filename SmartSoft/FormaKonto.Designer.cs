@@ -194,12 +194,12 @@
             btnSacuvaj.TabIndex = 4;
             btnSacuvaj.Text = "Sačuvaj";
             btnSacuvaj.UseVisualStyleBackColor = false;
+            btnSacuvaj.Click += btnSacuvaj_Click;
             // 
             // btnOtkazi
             // 
             btnOtkazi.BackColor = Color.FromArgb(24, 32, 73);
             btnOtkazi.Cursor = Cursors.Hand;
-            btnOtkazi.DialogResult = DialogResult.Cancel;
             btnOtkazi.FlatAppearance.BorderColor = Color.FromArgb(220, 230, 250);
             btnOtkazi.FlatAppearance.MouseOverBackColor = Color.FromArgb(49, 67, 130);
             btnOtkazi.FlatStyle = FlatStyle.Flat;
@@ -211,6 +211,7 @@
             btnOtkazi.TabIndex = 5;
             btnOtkazi.Text = "Otkaži";
             btnOtkazi.UseVisualStyleBackColor = false;
+            btnOtkazi.Click += btnOtkazi_Click;
             // 
             // FormaKonto
             // 

@@ -1,20 +1,84 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
-using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
+﻿using SmartSoft.PoslovnaLogika;
+using System;
 using System.Windows.Forms;
 
 namespace SmartSoft
 {
     public partial class FormaKonto : Form
     {
+        private int kontoId = 0;
+
         public FormaKonto()
         {
             InitializeComponent();
+
+            Text = "SmartSoft — Dodavanje konta";
+            lblNaslov.Text = "Novi konto";
         }
+
+        public FormaKonto(
+            int id, string sifra, string naziv,
+            string vrsta, bool aktivan) : this()
+        {
+            kontoId = id;
+
+            txtSifra.Text = sifra;
+            txtNaziv.Text = naziv;
+            cmbVrsta.SelectedItem = vrsta;
+            chkAktivan.Checked = aktivan;
+
+            Text = "SmartSoft — Izmena konta";
+            lblNaslov.Text = "Izmena konta";
+        }
+
+        private void btnSacuvaj_Click(object sender, EventArgs e)
+        {
+            try
+            {
+                PoslovnaKonta poslovnaKonta = new PoslovnaKonta();
+
+                bool uspesno;
+
+                if (kontoId == 0)
+                {
+                    uspesno = poslovnaKonta.DodajKonto(
+                        txtSifra.Text,
+                        txtNaziv.Text,
+                        cmbVrsta.Text,
+                        chkAktivan.Checked);
+                }
+                else
+                {
+                    uspesno = poslovnaKonta.IzmeniKonto(
+                        kontoId,
+                        txtSifra.Text,
+                        txtNaziv.Text,
+                        cmbVrsta.Text,
+                        chkAktivan.Checked);
+                }
+
+                MessageBox.Show(
+                    poslovnaKonta.Poruka,
+                    "Čuvanje konta");
+
+                if (uspesno)
+                {
+                    DialogResult = DialogResult.OK;
+                    Close();
+                }
+            }
+            catch (Exception greska)
+            {
+                MessageBox.Show(
+                    greska.Message,
+                    "Greška pri čuvanju konta");
+            }
+        }
+
+        private void btnOtkazi_Click(object sender, EventArgs e)
+        {
+            Close();
+        }
+        
     }
 }

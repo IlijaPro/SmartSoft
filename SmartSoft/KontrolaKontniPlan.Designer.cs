@@ -97,6 +97,7 @@
             txtPretraga.PlaceholderText = "Šifra ili naziv konta";
             txtPretraga.Size = new Size(300, 32);
             txtPretraga.TabIndex = 0;
+            txtPretraga.TextChanged += txtPretraga_TextChanged;
             // 
             // lblPretraga
             // 
@@ -154,6 +155,7 @@
             btnIzmeni.TabIndex = 1;
             btnIzmeni.Text = "Izmeni";
             btnIzmeni.UseVisualStyleBackColor = false;
+            btnIzmeni.Click += btnIzmeni_Click;
             // 
             // btnObrisi
             // 
@@ -170,6 +172,7 @@
             btnObrisi.TabIndex = 2;
             btnObrisi.Text = "Obriši";
             btnObrisi.UseVisualStyleBackColor = false;
+            btnObrisi.Click += btnObrisi_Click;
             // 
             // panelTabela
             // 

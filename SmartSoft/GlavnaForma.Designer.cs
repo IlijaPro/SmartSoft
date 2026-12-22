@@ -106,6 +106,7 @@
             btnPocetna.Text = "Početna";
             btnPocetna.TextAlign = ContentAlignment.MiddleLeft;
             btnPocetna.UseVisualStyleBackColor = false;
+            btnPocetna.Click += btnPocetna_Click;
             // 
             // btnKontniPlan
             // 
@@ -124,6 +125,7 @@
             btnKontniPlan.Text = "Kontni plan";
             btnKontniPlan.TextAlign = ContentAlignment.MiddleLeft;
             btnKontniPlan.UseVisualStyleBackColor = false;
+            btnKontniPlan.Click += btnKontniPlan_Click;
             // 
             // btnPartneri
             // 
@@ -464,12 +466,12 @@
             lblKorisnik.BackColor = Color.Transparent;
             lblKorisnik.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
             lblKorisnik.ForeColor = Color.FromArgb(100, 110, 130);
-            lblKorisnik.Location = new Point(207, 44);
+            lblKorisnik.Location = new Point(428, 52);
             lblKorisnik.Name = "lblKorisnik";
-            lblKorisnik.Size = new Size(405, 28);
+            lblKorisnik.Size = new Size(572, 28);
             lblKorisnik.TabIndex = 2;
             lblKorisnik.Text = "Korisnik: —";
-            lblKorisnik.TextAlign = ContentAlignment.MiddleRight;
+            lblKorisnik.TextAlign = ContentAlignment.MiddleLeft;
             // 
             // GlavnaForma
             // 
