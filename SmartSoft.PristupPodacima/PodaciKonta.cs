@@ -13,13 +13,13 @@ namespace SmartSoft.PristupPodacima
             using var komanda = new SqlCommand(
                 "SELECT Id, Sifra, Naziv, Vrsta, Aktivan " +
                 "FROM dbo.Konto " +
-                "WHERE Sifra LIKE @pretraga OR Naziv LIKE @pretraga " +
-                "ORDER BY Sifra",
-                konekcija);
+                "WHERE Sifra LIKE @pretraga OR Naziv LIKE @pretraga " +                                                                
+                   "ORDER BY Sifra",
+                konekcija);// ovo LIKE znaci da sql naredjuje da trazi podatke na nacin kako je odmah tu dole definisana promenljiva podatak
 
             komanda.Parameters.Add(
                 "@pretraga", SqlDbType.NVarChar, -1).Value =
-                "%" + pretraga + "%";
+                "%" + pretraga + "%";// ovo -1 znaci da moze biti maksimalna duzina stringa za tip promenljive nvarchar, a znak procenat moze miti bilo koji string pre i posle trazenog podatka
 
             using var adapter = new SqlDataAdapter(komanda);
 
@@ -29,7 +29,7 @@ namespace SmartSoft.PristupPodacima
             return konta;
         }
 
-        public bool PostojiSifra(string sifra, int izuzetakId = 0)
+        public bool PostojiSifra(string sifra, int izuzetakId = 0)// ova funkcija proverava da li konto sa odredjenom sifrom vec postoji a ovaj parametar izuzetakId je vrednost koju dobije svaki konto u momentu kada ka selekutujemo u tabeli i to na formi da bi program pamtio koji konto sa kojim id-em je selektovan
         {
             using var konekcija = KonekcijaBaze.KreirajKonekciju();
             konekcija.Open();
@@ -37,7 +37,7 @@ namespace SmartSoft.PristupPodacima
             using var komanda = new SqlCommand(
                 "SELECT COUNT(*) FROM dbo.Konto " +
                 "WHERE Sifra = @sifra AND Id <> @id",
-                konekcija);
+                konekcija); // ovaj znak <> znaci gde nije jednako
 
             komanda.Parameters.Add(
                 "@sifra", SqlDbType.NVarChar, 20).Value = sifra;
@@ -47,10 +47,10 @@ namespace SmartSoft.PristupPodacima
 
             int brojKonta = (int)komanda.ExecuteScalar();
 
-            return brojKonta > 0;
+            return brojKonta > 0;// ako je ovaj uslov tacan vraca true u suprotnom false
         }
 
-        public bool KontoJeKoriscen(int id)
+        public bool KontoJeKoriscen(int id) // ova metoda proverava vezu izmedju tabela stavka naloga i konta pomocu primarnog i stranog kljuca
         {
             using var konekcija = KonekcijaBaze.KreirajKonekciju();
             konekcija.Open();
@@ -58,14 +58,14 @@ namespace SmartSoft.PristupPodacima
             using var komanda = new SqlCommand(
                 "SELECT COUNT(*) FROM dbo.StavkaNaloga " +
                 "WHERE KontoId = @id",
-                konekcija);
+                konekcija); // u ovom slucaju primarni kljuc tabele StavkaNaloga je ovde id a strani KontoId
 
             komanda.Parameters.Add(
                 "@id", SqlDbType.Int).Value = id;
 
             int brojStavki = (int)komanda.ExecuteScalar();
 
-            return brojStavki > 0;
+            return brojStavki > 0; // ako je ovo tacno vraca true u suprotnom false
         }
 
         public bool DodajKonto(
@@ -93,10 +93,10 @@ namespace SmartSoft.PristupPodacima
 
             try
             {
-                return komanda.ExecuteNonQuery() == 1;
+                return komanda.ExecuteNonQuery() == 1; // da li je sa baze uticala na dodavanje 1 reda ako jeste vraca true a ako nije vraca false i ide u catch naredbu
             }
             catch (SqlException greska)
-                when (greska.Number == 2601 || greska.Number == 2627)
+                when (greska.Number == 2601 || greska.Number == 2627)// ovaj objekat greska kupi signale greske ako dodje do njih... ticu se ponavljanja jedinstvenih identifikatora i sifri konta
             {
                 return false;
             }

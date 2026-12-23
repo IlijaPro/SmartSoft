@@ -16,7 +16,7 @@ namespace SmartSoft
             lblNaslov.Text = "Novi konto";
         }
 
-        public FormaKonto(
+        public FormaKonto( // kostruktor koji daje promenljivama vrednosti koje su unesene sa forme 
             int id, string sifra, string naziv,
             string vrsta, bool aktivan) : this()
         {
@@ -42,7 +42,7 @@ namespace SmartSoft
                 if (kontoId == 0)
                 {
                     uspesno = poslovnaKonta.DodajKonto(
-                        txtSifra.Text,
+                        txtSifra.Text,// tekstualni sadrzaj tekstualnog polja txtSifra kao argument poziva funkcije DodajKonto koa se nalazi unutar poslovne logike...
                         txtNaziv.Text,
                         cmbVrsta.Text,
                         chkAktivan.Checked);

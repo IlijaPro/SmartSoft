@@ -22,20 +22,20 @@ namespace SmartSoft
                 DataTable konta =
                     poslovnaKonta.UcitajKonta(txtPretraga.Text);
 
-                tabelaKonta.AutoGenerateColumns = true;
+                tabelaKonta.AutoGenerateColumns = true; // ovde se definise da li ce se kolone tabele automatski definisati ili ne... 
                 tabelaKonta.DataSource = konta;
 
                 tabelaKonta.Columns[0].Visible = false;
                 tabelaKonta.Columns[1].HeaderText = "Šifra";
                 tabelaKonta.Columns[2].HeaderText = "Naziv konta";
                 tabelaKonta.Columns[3].HeaderText = "Vrsta";
-                tabelaKonta.Columns[4].HeaderText = "Aktivan";
+                tabelaKonta.Columns[4].HeaderText = "Aktivan"; // ovde se definisu nazivi kolona tabele za prikaz podataka na formi
 
                 tabelaKonta.ClearSelection();
                 tabelaKonta.CurrentCell = null;
 
                 lblBrojKonta.Text =
-                    "Broj prikazanih konta: " + konta.Rows.Count;
+                    "Broj prikazanih konta: " + konta.Rows.Count; // ovde se definise broj konti
             }
             catch (Exception greska)
             {
@@ -77,7 +77,7 @@ namespace SmartSoft
             DataRowView konto =
                 (DataRowView)tabelaKonta.CurrentRow.DataBoundItem;
 
-            int id = (int)konto["Id"];
+            int id = (int)konto["Id"]; // DOBIJANJE TOG ID-A SELEKCIJE....
             string sifra = (string)konto["Sifra"];
             string naziv = (string)konto["Naziv"];
 
@@ -135,7 +135,7 @@ namespace SmartSoft
             using (FormaKonto forma =
                 new FormaKonto(id, sifra, naziv, vrsta, aktivan))
             {
-                if (forma.ShowDialog(this) == DialogResult.OK)
+                if (forma.ShowDialog(this) == DialogResult.OK) // da li su uspesno izmenjeni podaci ako jesu onda se iscitavaju svi podaci iz baze i osvezavaju u tabeli za prikaz na formi  
                 {
                     UcitajKonta();
                 }

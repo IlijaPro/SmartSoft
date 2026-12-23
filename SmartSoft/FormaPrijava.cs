@@ -10,7 +10,7 @@ namespace SmartSoft
             InitializeComponent();
         }
 
-        private void btnPrikaziLozinku_Click(
+        private void btnPrikaziLozinku_Click( // funkcija za ono oko za vidljivost lozinke 
             object? sender, EventArgs e)
         {
             txtLozinka.UseSystemPasswordChar =
@@ -35,11 +35,21 @@ namespace SmartSoft
                 string punoIme = prijava.PunoIme;
                 string uloga = prijava.Uloga;
 
+                txtKorisnickoIme.Text = "";
+                txtLozinka.Text = "";
+
+                Hide();
+
+
                 using (GlavnaForma glavna = new GlavnaForma(
-                    punoIme, uloga, prijava.KorisnikId))
+                    punoIme, uloga, prijava.KorisnikId))// ovo KorisnikId koristi se kasnije za fazu "Pocetno stanje"
                 {
                     glavna.ShowDialog();
+                   
+
                 }
+                Show();
+                txtKorisnickoIme.Focus(); // kursor se vraca na polje za unos korisnickog imena nakon sto se zatvori glavna forma tipa kada se klikne na dugme "Odjava" u glavnoj formi
             }
             else
             {

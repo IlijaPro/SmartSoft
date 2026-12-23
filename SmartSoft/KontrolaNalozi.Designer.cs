@@ -16,8 +16,8 @@
 
         private void InitializeComponent()
         {
-            DataGridViewCellStyle dataGridViewCellStyle1 = new DataGridViewCellStyle();
-            DataGridViewCellStyle dataGridViewCellStyle2 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle9 = new DataGridViewCellStyle();
+            DataGridViewCellStyle dataGridViewCellStyle10 = new DataGridViewCellStyle();
             panelZaglavlje = new Panel();
             lblNaslov = new Label();
             lblOpis = new Label();
@@ -245,6 +245,7 @@
             btnIzmeni.TabIndex = 6;
             btnIzmeni.Text = "Izmeni";
             btnIzmeni.UseVisualStyleBackColor = false;
+            btnIzmeni.Click += btnIzmeni_Click;
             // 
             // btnObrisi
             // 
@@ -260,6 +261,7 @@
             btnObrisi.TabIndex = 7;
             btnObrisi.Text = "Obriši";
             btnObrisi.UseVisualStyleBackColor = false;
+            btnObrisi.Click += btnObrisi_Click;
             // 
             // btnProknjizi
             // 
@@ -275,6 +277,7 @@
             btnProknjizi.TabIndex = 8;
             btnProknjizi.Text = "Proknjiži";
             btnProknjizi.UseVisualStyleBackColor = false;
+            btnProknjizi.Click += btnProknjizi_Click;
             // 
             // btnStorniraj
             // 
@@ -290,6 +293,7 @@
             btnStorniraj.TabIndex = 9;
             btnStorniraj.Text = "Storniraj";
             btnStorniraj.UseVisualStyleBackColor = false;
+            btnStorniraj.Click += btnStorniraj_Click;
             // 
             // btnStampaj
             // 
@@ -305,6 +309,7 @@
             btnStampaj.TabIndex = 10;
             btnStampaj.Text = "Štampaj";
             btnStampaj.UseVisualStyleBackColor = false;
+            btnStampaj.Click += btnStampaj_Click;
             // 
             // panelTabela
             // 
@@ -324,23 +329,23 @@
             tabelaNalozi.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
             tabelaNalozi.BackgroundColor = Color.White;
             tabelaNalozi.BorderStyle = BorderStyle.None;
-            dataGridViewCellStyle1.BackColor = Color.FromArgb(24, 32, 73);
-            dataGridViewCellStyle1.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
-            dataGridViewCellStyle1.ForeColor = Color.White;
-            dataGridViewCellStyle1.SelectionBackColor = Color.FromArgb(24, 32, 73);
-            dataGridViewCellStyle1.SelectionForeColor = Color.White;
-            tabelaNalozi.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle1;
+            dataGridViewCellStyle9.BackColor = Color.FromArgb(24, 32, 73);
+            dataGridViewCellStyle9.Font = new Font("Segoe UI", 10F, FontStyle.Bold);
+            dataGridViewCellStyle9.ForeColor = Color.White;
+            dataGridViewCellStyle9.SelectionBackColor = Color.FromArgb(24, 32, 73);
+            dataGridViewCellStyle9.SelectionForeColor = Color.White;
+            tabelaNalozi.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle9;
             tabelaNalozi.ColumnHeadersHeight = 46;
             tabelaNalozi.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            dataGridViewCellStyle2.Alignment = DataGridViewContentAlignment.MiddleLeft;
-            dataGridViewCellStyle2.BackColor = Color.White;
-            dataGridViewCellStyle2.Font = new Font("Segoe UI", 10F);
-            dataGridViewCellStyle2.ForeColor = Color.FromArgb(40, 50, 75);
-            dataGridViewCellStyle2.Padding = new Padding(5, 0, 5, 0);
-            dataGridViewCellStyle2.SelectionBackColor = Color.FromArgb(218, 228, 250);
-            dataGridViewCellStyle2.SelectionForeColor = Color.FromArgb(24, 32, 73);
-            dataGridViewCellStyle2.WrapMode = DataGridViewTriState.False;
-            tabelaNalozi.DefaultCellStyle = dataGridViewCellStyle2;
+            dataGridViewCellStyle10.Alignment = DataGridViewContentAlignment.MiddleLeft;
+            dataGridViewCellStyle10.BackColor = Color.White;
+            dataGridViewCellStyle10.Font = new Font("Segoe UI", 10F);
+            dataGridViewCellStyle10.ForeColor = Color.FromArgb(40, 50, 75);
+            dataGridViewCellStyle10.Padding = new Padding(5, 0, 5, 0);
+            dataGridViewCellStyle10.SelectionBackColor = Color.FromArgb(218, 228, 250);
+            dataGridViewCellStyle10.SelectionForeColor = Color.FromArgb(24, 32, 73);
+            dataGridViewCellStyle10.WrapMode = DataGridViewTriState.False;
+            tabelaNalozi.DefaultCellStyle = dataGridViewCellStyle10;
             tabelaNalozi.Dock = DockStyle.Fill;
             tabelaNalozi.EnableHeadersVisualStyles = false;
             tabelaNalozi.GridColor = Color.FromArgb(230, 234, 242);

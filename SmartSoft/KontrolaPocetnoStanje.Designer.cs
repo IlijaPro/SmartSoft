@@ -31,8 +31,8 @@
             btnUkloniStavku = new Button();
             panelTabela = new Panel();
             tabelaStavke = new DataGridView();
-            kolonaKonto = new DataGridViewComboBoxColumn();
-            kolonaPartner = new DataGridViewComboBoxColumn();
+            kolonaKonto = new DataGridViewComboBoxColumn();// kreiranje celije padajuce liste..... 
+            kolonaPartner = new DataGridViewComboBoxColumn();// kreiranje celije padajuce liste.... 
             kolonaDuguje = new DataGridViewTextBoxColumn();
             kolonaPotrazuje = new DataGridViewTextBoxColumn();
             panelZbir = new Panel();
@@ -212,7 +212,7 @@
             tabelaStavke.ColumnHeadersDefaultCellStyle = dataGridViewCellStyle10;
             tabelaStavke.ColumnHeadersHeight = 46;
             tabelaStavke.ColumnHeadersHeightSizeMode = DataGridViewColumnHeadersHeightSizeMode.DisableResizing;
-            tabelaStavke.Columns.AddRange(new DataGridViewColumn[] { kolonaKonto, kolonaPartner, kolonaDuguje, kolonaPotrazuje });
+            tabelaStavke.Columns.AddRange(new DataGridViewColumn[] { kolonaKonto, kolonaPartner, kolonaDuguje, kolonaPotrazuje }); // DODAVANJE KOLONA U TABELU
             dataGridViewCellStyle12.Alignment = DataGridViewContentAlignment.MiddleLeft;
             dataGridViewCellStyle12.BackColor = Color.White;
             dataGridViewCellStyle12.Font = new Font("Segoe UI", 10F);

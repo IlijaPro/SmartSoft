@@ -73,7 +73,7 @@ namespace SmartSoft.PoslovnaLogika
 
         public void IzracunajZbirove(DataTable stavke)
         {
-            UkupnoDuguje = 0m;
+            UkupnoDuguje = 0m;// OVO M ZNACI DA NULU POSTAVLJAJU NA DECIMAL
             UkupnoPotrazuje = 0m;
 
             foreach (DataRow stavka in stavke.Rows)

@@ -4,7 +4,7 @@ namespace SmartSoft
 {
     public partial class GlavnaForma : Form
     {
-        private KontrolaKontniPlan? ekranKontnogPlana;
+        private KontrolaKontniPlan? ekranKontnogPlana; // definisanje kontroli koje su povezane sa glavnom formom...
         private KontrolaPartneri? ekranPartnera;
         private KontrolaPocetnoStanje? ekranPocetnogStanja;
 
@@ -21,7 +21,7 @@ namespace SmartSoft
             lblKorisnik.Text =
                 "Korisnik: " + punoIme + " | Uloga: " + uloga;
 
-            btnKorisnici.Visible = uloga == "Administrator";
+            btnKorisnici.Visible = uloga == "Administrator";// OPCIJA ZA KORISNIKE I NJIHOVE NALOGE JE VIDLJIVA AKO JE uloga="Administrator" 
 
             btnPocetna.BackColor = Color.FromArgb(49, 67, 130);
             btnKontniPlan.BackColor = Color.Transparent;

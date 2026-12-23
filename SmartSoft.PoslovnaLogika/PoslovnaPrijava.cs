@@ -25,9 +25,10 @@ namespace SmartSoft.PoslovnaLogika
                 return false;
             }
 
-            PodaciPrijave podaci = new PodaciPrijave();
+            PodaciPrijave podaci = new PodaciPrijave();// kreiramo objekat na osnovu kojeg pristupamo nizem sloju "PodaciPrijave"
 
-            if (podaci.ProveriPodatke(ime.Trim(), lozinka))
+
+            if (podaci.ProveriPodatke(ime.Trim(), lozinka))// ovo trim znaci uklanja sve praznine sa pocetka i kraja teksta
             {
                 KorisnikId = podaci.KorisnikId;
                 PunoIme = podaci.PunoIme;

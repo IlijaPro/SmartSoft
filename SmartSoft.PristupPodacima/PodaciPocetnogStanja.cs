@@ -14,7 +14,7 @@ namespace SmartSoft.PristupPodacima
             using var komanda = new SqlCommand(
                 "SELECT Id, Godina, DatumOd, DatumDo " +
                 "FROM dbo.PoslovnaGodina ORDER BY Godina DESC",
-                konekcija);
+                konekcija);// DESC OPADAJUCI REDDOSLED U OVOM SLUCAJU PO GODINAMA
 
             using var adapter = new SqlDataAdapter(komanda);
 
@@ -33,7 +33,7 @@ namespace SmartSoft.PristupPodacima
                 "SELECT Id, Sifra, Naziv, Aktivan, " +
                 "Sifra + N' — ' + Naziv AS Prikaz " +
                 "FROM dbo.Konto ORDER BY Sifra",
-                konekcija);
+                konekcija); // SLOVO N PODRZAVA UNICODE TIPA Š Ć ITD.... A OVDE SE SIFRA I NAZIV SPAJAU U JEDAN PARAMETAR PRIKAZ U REZULTATAU
 
             using var adapter = new SqlDataAdapter(komanda);
 
@@ -157,7 +157,7 @@ namespace SmartSoft.PristupPodacima
                     "AND p.DatumOd = g.DatumOd " +
                     "AND p.Zakljucan = 0",
                     konekcija,
-                    transakcija);
+                    transakcija);// U SUSTINI UPDLOCK I HOLDLOCK SPRECAVAJU DRUGIM TRANSAKCIJAMA DA ISTOVREMENO MENJAU PODATKE NAD KOJIM OVE TRANSAKCIJETRENUTNO MANIPULISU BAR DOK SE IZVRSAVAJU
 
                 komandaGodina.Parameters.Add(
                     "@godinaId", SqlDbType.Int).Value = godinaId;
@@ -210,7 +210,7 @@ namespace SmartSoft.PristupPodacima
                     "N'Početno stanje', N'Proknjižen', " +
                     "@korisnikId, @korisnikId, SYSUTCDATETIME())",
                     konekcija,
-                    transakcija);
+                    transakcija);// OUTPUT INSERTED.Id VRACA VREDNOST Id od NOVOG NALOGA KOJI JE DODAT...
 
                 komandaNalog.Parameters.Add(
                     "@godinaId", SqlDbType.Int).Value = godinaId;
@@ -244,7 +244,7 @@ namespace SmartSoft.PristupPodacima
                         "(SELECT 1 FROM dbo.Partner WITH (HOLDLOCK) " +
                         "WHERE Id = @partnerId))",
                         konekcija,
-                        transakcija);
+                        transakcija);// ovde SELECT 1 ZNACI DA SE PROVERI POSTOJANJE KONTA I VRACA 1 UKOLIKO POSTOJI 
 
                     komandaStavka.Parameters.Add(
                         "@nalogId", SqlDbType.Int).Value = nalogId;
@@ -254,7 +254,7 @@ namespace SmartSoft.PristupPodacima
 
                     komandaStavka.Parameters.Add(
                         "@kontoId", SqlDbType.Int).Value =
-                        stavka["KontoId"];
+                        stavka["KontoId"];// PRISTUP POLJIMA TABELE ZA PRIKAZ
 
                     komandaStavka.Parameters.Add(
                         "@partnerId", SqlDbType.Int).Value =
@@ -264,8 +264,8 @@ namespace SmartSoft.PristupPodacima
                         komandaStavka.Parameters.Add(
                             "@duguje", SqlDbType.Decimal);
 
-                    duguje.Precision = 18;
-                    duguje.Scale = 2;
+                    duguje.Precision = 18;// najvise 18 cifara ukupno
+                    duguje.Scale = 2;// od toga dve cifre su iza decimalnog zareza
                     duguje.Value = stavka["Duguje"];
 
                     SqlParameter potrazuje =

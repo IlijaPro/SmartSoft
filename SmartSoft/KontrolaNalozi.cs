@@ -19,7 +19,32 @@ namespace SmartSoft
 
         private void btnDodaj_Click(object sender, EventArgs e)
         {
-            
+
+        }
+
+        private void btnIzmeni_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnObrisi_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnProknjizi_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnStorniraj_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void btnStampaj_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }

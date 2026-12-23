@@ -10,7 +10,7 @@ namespace SmartSoft
     public partial class KontrolaPocetnoStanje : UserControl
     {
         private readonly PoslovnoPocetnoStanje poslovnoStanje =
-            new PoslovnoPocetnoStanje();
+            new PoslovnoPocetnoStanje();// OVDE POVEZUJEMO KONTROLU SA POSLOVNOM LOGIKOM PREKO OBJEKTA "poslovnoStanje
 
         private DataTable stavke = new DataTable();
         private readonly BindingSource izvorStavki = new BindingSource();
@@ -26,7 +26,7 @@ namespace SmartSoft
 
         public bool ImaIzmena { get; private set; }
 
-        public KontrolaPocetnoStanje()
+        public KontrolaPocetnoStanje()// POCETNO STANJE DUGMATI KADA JOS NISTA NIJE UNESENO... 
         {
             InitializeComponent();
 
@@ -132,7 +132,7 @@ namespace SmartSoft
 
         private void OsveziZbirove()
         {
-            poslovnoStanje.IzracunajZbirove(stavke);
+            poslovnoStanje.IzracunajZbirove(stavke);// stavke su ovde definisane kao objekat klase DataTable() gore na vrhu je definisano
 
             decimal duguje = poslovnoStanje.UkupnoDuguje;
             decimal potrazuje = poslovnoStanje.UkupnoPotrazuje;
@@ -152,7 +152,7 @@ namespace SmartSoft
             }
         }
 
-        private void PodesiDugmad()
+        private void PodesiDugmad()// ovde podesavamo dugmadi da li su omoguceni ili ne u zavisnosti na to da li je odabrana poslovna godina
         {
             bool istaGodina =
                 cmbGodina.SelectedIndex >= 0 &&
@@ -289,7 +289,7 @@ namespace SmartSoft
 
             tabelaStavke.CurrentCell =
                 tabelaStavke.Rows[tabelaStavke.Rows.Count - 1]
-                    .Cells["kolonaKonto"];
+                    .Cells["kolonaKonto"];// ovo kad unesem uspesnu stavku pa me vrati tako da se automatski selektuje polje kolonakonto u poslednjoj koloni
 
             OsveziZbirove();
         }
