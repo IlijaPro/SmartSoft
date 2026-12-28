@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?PowerDesigner AppLocale="UTF16" ID="{E8324496-80D8-4CE1-95E8-E63842DDFA16}" Label="" LastModificationDate="1798459200" Name="Arhitektura SmartSoft" Objects="7" Symbols="7" Target="Analysis" TargetLink="Reference" Type="{18112060-1A4B-11D1-83D9-444553540000}" signature="CLD_OBJECT_MODEL" version="15.0.0.2613"?>
+<Model xmlns:a="attribute" xmlns:c="collection" xmlns:o="object">
+  <o:RootObject Id="o1">
+    <c:Children>
+      <o:Model Id="o2"><a:ObjectID>E8324496-80D8-4CE1-95E8-E63842DDFA16</a:ObjectID><a:Name>Arhitektura SmartSoft</a:Name><a:Code>SMARTSOFT_ARHITEKTURA</a:Code><a:CreationDate>1798459200</a:CreationDate><a:Creator>Ilija Ljubojević</a:Creator><a:ModificationDate>1798459200</a:ModificationDate><a:Modifier>Ilija Ljubojević</a:Modifier><a:Comment>Logički prikaz pozivanja slojeva i pristupa bazi. Dijagram ne prikazuje sve reference između projekata niti sve klase aplikacije.</a:Comment><a:ModelOptionsText>[ModelOptions]
+
+[ModelOptions\Cld]
+CaseSensitive=Yes
+DisplayName=Yes</a:ModelOptionsText><c:ObjectLanguage>
+<o:Shortcut Id="o3">
+<a:ObjectID>B5CF7736-3220-4A43-B15A-BF1BE7FA5296</a:ObjectID>
+<a:Name>Analysis</a:Name>
+<a:Code>Analysis</a:Code>
+<a:CreationDate>1461662294</a:CreationDate>
+<a:Creator>Administrator</a:Creator>
+<a:ModificationDate>1461662294</a:ModificationDate>
+<a:Modifier>Administrator</a:Modifier>
+<a:TargetStereotype/>
+<a:TargetID>87317290-AF03-469F-BC1E-99593F18A4AB</a:TargetID>
+<a:TargetClassID>1811206C-1A4B-11D1-83D9-444553540000</a:TargetClassID>
+</o:Shortcut>
+</c:ObjectLanguage>
+<c:DefaultDiagram><o:ComponentDiagram Ref="o4"/></c:DefaultDiagram><c:ComponentDiagrams><o:ComponentDiagram Id="o4"><a:ObjectID>1A9BF5FF-42C7-459E-A2C4-2DB22DD632A8</a:ObjectID><a:Name>Troslojna arhitektura SmartSoft</a:Name><a:Code>TROSLOJNA_ARHITEKTURA</a:Code><a:CreationDate>1798459200</a:CreationDate><a:Creator>Ilija Ljubojević</a:Creator><a:ModificationDate>1798459200</a:ModificationDate><a:Modifier>Ilija Ljubojević</a:Modifier><a:DisplayPreferences>[DisplayPreferences]
+
+[DisplayPreferences\General]
+Adjust to text=No
+Snap Grid=No
+Display Grid=No
+Show Page Delimiter=No
+Activate automatic link routing=No
+Window color=255 255 255
+Component.DisplayName=Yes
+Component.DisplayComment=Yes
+Component.DisplayedStereotype=Yes
+Component_SymbolLayout=&lt;Form&gt;[CRLF]&lt;StandardAttribute Name="Stereotype" Attribute="Stereotype" Prefix="&amp;lt;&amp;lt;" Suffix="&amp;gt;&amp;gt;" Alignment="CNTR" Mandatory="No" /&gt;[CRLF]&lt;StandardAttribute Name="Name" Attribute="DisplayName" Alignment="CNTR" Mandatory="Yes" /&gt;[CRLF]&lt;Separator Name="Separator" /&gt;[CRLF]&lt;StandardAttribute Name="Comment" Attribute="Comment" Alignment="CNTR" Mandatory="No" /&gt;[CRLF]&lt;/Form&gt;
+Dependency.DisplayName=Yes
+Dependency.DisplayedStereotype=No
+</a:DisplayPreferences><a:PaperSize>(8268, 11693)</a:PaperSize><a:PageMargins>((394,394), (394,394))</a:PageMargins><a:Scale>100</a:Scale><a:PageOrientation>1</a:PageOrientation><a:PaperSource>15</a:PaperSource><c:Symbols><o:ComponentSymbol Id="o20"><a:CreationDate>1798459200</a:CreationDate><a:ModificationDate>1798459200</a:ModificationDate><a:Rect>((-18500,0), (18500,8000))</a:Rect><a:LineColor>7030312</a:LineColor><a:LineWidth>2</a:LineWidth><a:FillColor>16445930</a:FillColor><a:ShadowColor>16777215</a:ShadowColor><a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,12,B
+COMMENT 0 Arial,11,N</a:FontList><a:BrushStyle>6</a:BrushStyle><c:Object><o:Component Ref="o10"/></c:Object></o:ComponentSymbol><o:ComponentSymbol Id="o21"><a:CreationDate>1798459200</a:CreationDate><a:ModificationDate>1798459200</a:ModificationDate><a:Rect>((-18500,14000), (18500,22000))</a:Rect><a:LineColor>7030312</a:LineColor><a:LineWidth>2</a:LineWidth><a:FillColor>16445930</a:FillColor><a:ShadowColor>16777215</a:ShadowColor><a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,12,B
+COMMENT 0 Arial,11,N</a:FontList><a:BrushStyle>6</a:BrushStyle><c:Object><o:Component Ref="o11"/></c:Object></o:ComponentSymbol><o:ComponentSymbol Id="o22"><a:CreationDate>1798459200</a:CreationDate><a:ModificationDate>1798459200</a:ModificationDate><a:Rect>((-18500,28000), (18500,36000))</a:Rect><a:LineColor>7030312</a:LineColor><a:LineWidth>2</a:LineWidth><a:FillColor>16445930</a:FillColor><a:ShadowColor>16777215</a:ShadowColor><a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,12,B
+COMMENT 0 Arial,11,N</a:FontList><a:BrushStyle>6</a:BrushStyle><c:Object><o:Component Ref="o12"/></c:Object></o:ComponentSymbol><o:ComponentSymbol Id="o23"><a:CreationDate>1798459200</a:CreationDate><a:ModificationDate>1798459200</a:ModificationDate><a:Rect>((-18500,42000), (18500,50000))</a:Rect><a:LineColor>7030312</a:LineColor><a:LineWidth>2</a:LineWidth><a:FillColor>15660522</a:FillColor><a:ShadowColor>16777215</a:ShadowColor><a:FontList>STRN 0 Arial,11,N
+DISPNAME 0 Arial,12,B
+COMMENT 0 Arial,11,N</a:FontList><a:BrushStyle>6</a:BrushStyle><c:Object><o:Component Ref="o13"/></c:Object></o:ComponentSymbol><o:DependencySymbol Id="o40"><a:CreationDate>1798459200</a:CreationDate><a:ModificationDate>1798459200</a:ModificationDate><a:Rect>((0,8000), (0,14000))</a:Rect><a:ListOfPoints>((0,8000),(0,14000))</a:ListOfPoints><a:ArrowStyle>8</a:ArrowStyle><a:LineColor>7030312</a:LineColor><a:LineWidth>2</a:LineWidth><a:DashStyle>2</a:DashStyle><a:FontList> 0 Arial,10,N</a:FontList><c:SourceSymbol><o:ComponentSymbol Ref="o20"/></c:SourceSymbol><c:DestinationSymbol><o:ComponentSymbol Ref="o21"/></c:DestinationSymbol><c:Object><o:Dependency Ref="o30"/></c:Object></o:DependencySymbol><o:DependencySymbol Id="o41"><a:CreationDate>1798459200</a:CreationDate><a:ModificationDate>1798459200</a:ModificationDate><a:Rect>((0,22000), (0,28000))</a:Rect><a:ListOfPoints>((0,22000),(0,28000))</a:ListOfPoints><a:ArrowStyle>8</a:ArrowStyle><a:LineColor>7030312</a:LineColor><a:LineWidth>2</a:LineWidth><a:DashStyle>2</a:DashStyle><a:FontList> 0 Arial,10,N</a:FontList><c:SourceSymbol><o:ComponentSymbol Ref="o21"/></c:SourceSymbol><c:DestinationSymbol><o:ComponentSymbol Ref="o22"/></c:DestinationSymbol><c:Object><o:Dependency Ref="o31"/></c:Object></o:DependencySymbol><o:DependencySymbol Id="o42"><a:CreationDate>1798459200</a:CreationDate><a:ModificationDate>1798459200</a:ModificationDate><a:Rect>((0,36000), (0,42000))</a:Rect><a:ListOfPoints>((0,36000),(0,42000))</a:ListOfPoints><a:ArrowStyle>8</a:ArrowStyle><a:LineColor>7030312</a:LineColor><a:LineWidth>2</a:LineWidth><a:DashStyle>2</a:DashStyle><a:FontList> 0 Arial,10,N</a:FontList><c:SourceSymbol><o:ComponentSymbol Ref="o22"/></c:SourceSymbol><c:DestinationSymbol><o:ComponentSymbol Ref="o23"/></c:DestinationSymbol><c:Object><o:Dependency Ref="o32"/></c:Object></o:DependencySymbol></c:Symbols></o:ComponentDiagram></c:ComponentDiagrams><c:Components><o:Component Id="o10"><a:ObjectID>B7E8EDEB-8114-4F76-AC95-5FCA060867A6</a:ObjectID><a:Name>SmartSoft</a:Name><a:Code>SMARTSOFT</a:Code><a:CreationDate>1798459200</a:CreationDate><a:Creator>Ilija Ljubojević</a:Creator><a:ModificationDate>1798459200</a:ModificationDate><a:Modifier>Ilija Ljubojević</a:Modifier><a:Stereotype>Korisnički interfejs</a:Stereotype><a:Comment>Forme i korisničke kontrole</a:Comment></o:Component><o:Component Id="o11"><a:ObjectID>FE700D75-C0D9-48F9-99FB-346942A80346</a:ObjectID><a:Name>SmartSoft.PoslovnaLogika</a:Name><a:Code>SMARTSOFT_POSLOVNA_LOGIKA</a:Code><a:CreationDate>1798459200</a:CreationDate><a:Creator>Ilija Ljubojević</a:Creator><a:ModificationDate>1798459200</a:ModificationDate><a:Modifier>Ilija Ljubojević</a:Modifier><a:Stereotype>Poslovna logika</a:Stereotype><a:Comment>Poslovna pravila i provere</a:Comment></o:Component><o:Component Id="o12"><a:ObjectID>B0BE8C42-DEF1-4343-9645-6BB84E9E728F</a:ObjectID><a:Name>SmartSoft.PristupPodacima</a:Name><a:Code>SMARTSOFT_PRISTUP_PODACIMA</a:Code><a:CreationDate>1798459200</a:CreationDate><a:Creator>Ilija Ljubojević</a:Creator><a:ModificationDate>1798459200</a:ModificationDate><a:Modifier>Ilija Ljubojević</a:Modifier><a:Stereotype>Pristup podacima</a:Stereotype><a:Comment>Konekcija i SQL naredbe</a:Comment></o:Component><o:Component Id="o13"><a:ObjectID>817B38FD-ED1D-4361-B637-64961449088C</a:ObjectID><a:Name>SmartSoftBaza</a:Name><a:Code>SMARTSOFT_BAZA</a:Code><a:CreationDate>1798459200</a:CreationDate><a:Creator>Ilija Ljubojević</a:Creator><a:ModificationDate>1798459200</a:ModificationDate><a:Modifier>Ilija Ljubojević</a:Modifier><a:Stereotype>Baza podataka</a:Stereotype><a:Comment>Microsoft SQL Server</a:Comment></o:Component></c:Components><c:Dependencies><o:Dependency Id="o30"><a:ObjectID>755729E5-197B-4E29-A8CF-9E44B20300C1</a:ObjectID><a:Name>Poziva poslovne metode</a:Name><a:Code>VEZA_1</a:Code><a:CreationDate>1798459200</a:CreationDate><a:Creator>Ilija Ljubojević</a:Creator><a:ModificationDate>1798459200</a:ModificationDate><a:Modifier>Ilija Ljubojević</a:Modifier><c:Object1><o:Component Ref="o10"/></c:Object1><c:Object2><o:Component Ref="o11"/></c:Object2></o:Dependency><o:Dependency Id="o31"><a:ObjectID>7FAC806B-351C-4D56-8C75-1EC2A7329B53</a:ObjectID><a:Name>Zahteva čitanje ili upis</a:Name><a:Code>VEZA_2</a:Code><a:CreationDate>1798459200</a:CreationDate><a:Creator>Ilija Ljubojević</a:Creator><a:ModificationDate>1798459200</a:ModificationDate><a:Modifier>Ilija Ljubojević</a:Modifier><c:Object1><o:Component Ref="o11"/></c:Object1><c:Object2><o:Component Ref="o12"/></c:Object2></o:Dependency><o:Dependency Id="o32"><a:ObjectID>C9D1DACD-A56F-4BFC-9648-54C8772202B2</a:ObjectID><a:Name>Izvršava SQL naredbe</a:Name><a:Code>VEZA_3</a:Code><a:CreationDate>1798459200</a:CreationDate><a:Creator>Ilija Ljubojević</a:Creator><a:ModificationDate>1798459200</a:ModificationDate><a:Modifier>Ilija Ljubojević</a:Modifier><c:Object1><o:Component Ref="o12"/></c:Object1><c:Object2><o:Component Ref="o13"/></c:Object2></o:Dependency></c:Dependencies><c:TargetModels>
+<o:TargetModel Id="o55">
+<a:ObjectID>4E1E1445-D56D-424D-AE94-21572F21136C</a:ObjectID>
+<a:Name>Analysis</a:Name>
+<a:Code>Analysis</a:Code>
+<a:CreationDate>1461662294</a:CreationDate>
+<a:Creator>Administrator</a:Creator>
+<a:ModificationDate>1461662294</a:ModificationDate>
+<a:Modifier>Administrator</a:Modifier>
+<a:TargetModelURL>file:///%_OBJLANG%/analysis.xol</a:TargetModelURL>
+<a:TargetModelID>87317290-AF03-469F-BC1E-99593F18A4AB</a:TargetModelID>
+<a:TargetModelClassID>1811206C-1A4B-11D1-83D9-444553540000</a:TargetModelClassID>
+<c:SessionShortcuts>
+<o:Shortcut Ref="o3"/>
+</c:SessionShortcuts>
+</o:TargetModel>
+</c:TargetModels>
+</o:Model>
+    </c:Children>
+  </o:RootObject>
+</Model>
