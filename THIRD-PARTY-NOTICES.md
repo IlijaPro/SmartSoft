@@ -8,14 +8,7 @@ SmartSoft koristi sledeće direktno dodate NuGet biblioteke:
 - Licenca: MIT
 - Izvor: https://www.nuget.org/packages/Microsoft.Data.SqlClient/7.1.2
 
-## Microsoft.Extensions.Identity.Core
-- Verzija: 8.0.0
-- Autor: Microsoft
-- Licenca: MIT
-- Izvor: https://www.nuget.org/packages/Microsoft.Extensions.Identity.Core/8.0.0
 
-Biblioteke zadržavaju svoje licence i autorska prava.
-MIT licenca izvornog koda SmartSoft-a ne zamenjuje njihove licence.
 
 ## Pozadinska slika
 
